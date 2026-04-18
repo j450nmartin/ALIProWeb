@@ -1,0 +1,7 @@
+{
+  "ticketId": "hs_ticket_demo_001",
+  "customerId": "cust_demo_123",
+  "filename": "sample-upload.xlsx",
+  "actionType": "update",
+  "status": "processing"
+}

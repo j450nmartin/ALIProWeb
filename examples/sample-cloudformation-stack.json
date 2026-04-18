@@ -1,0 +1,10 @@
+{
+  "stackName": "aliproweb-prod",
+  "managedWith": "AWS CloudFormation",
+  "capabilities": [
+    "IAM",
+    "parameterized environments",
+    "controlled updates"
+  ],
+  "notes": "Illustrative example only; no real resource identifiers included."
+}

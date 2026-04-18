@@ -1,0 +1,11 @@
+name: markdown-lint-placeholder
+
+on:
+  workflow_dispatch:
+
+jobs:
+  placeholder:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Placeholder
+        run: echo "Add markdown linting or docs validation here."

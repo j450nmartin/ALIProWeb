@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1100" viewBox="0 0 1700 1100">
+  <style>
+    .bg { fill: #f8fafc; }
+    .title { font: 700 30px Arial, sans-serif; fill: #111827; }
+    .subtitle { font: 400 15px Arial, sans-serif; fill: #475569; }
+
+    .label { font: 700 20px Arial, sans-serif; fill: #111827; text-anchor: middle; dominant-baseline: middle; }
+    .body { font: 400 14px Arial, sans-serif; fill: #475569; text-anchor: middle; dominant-baseline: middle; }
+    .body-left { font: 400 14px Arial, sans-serif; fill: #475569; text-anchor: start; dominant-baseline: middle; }
+    .small { font: 600 13px Arial, sans-serif; fill: #334155; text-anchor: middle; dominant-baseline: middle; }
+    .group-title { font: 700 16px Arial, sans-serif; fill: #334155; text-anchor: start; dominant-baseline: middle; }
+
+    .box { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; rx: 16; ry: 16; }
+    .box-accent { fill: #f8fafc; stroke: #94a3b8; stroke-width: 2; rx: 16; ry: 16; }
+    .box-control { fill: #f1f5f9; stroke: #94a3b8; stroke-width: 2; rx: 16; ry: 16; }
+
+    .arrow { stroke: #64748b; stroke-width: 2.8; fill: none; marker-end: url(#arrow); }
+    .soft { stroke: #94a3b8; stroke-width: 2.2; fill: none; marker-end: url(#arrowSoft); }
+    .connector { stroke: #cbd5e1; stroke-width: 2.2; fill: none; }
+
+    .ring { fill: none; stroke: #e2e8f0; stroke-width: 1.5; stroke-dasharray: 4 6; }
+  </style>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrowSoft" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1700" height="1100"/>
+
+  <text x="60" y="56" class="title">ALIProWeb Integration Map</text>
+  <text x="60" y="88" class="subtitle">System dependencies, external services, and platform control surfaces</text>
+
+  <!-- Center ring -->
+  <ellipse cx="850" cy="430" rx="500" ry="270" class="ring"/>
+
+  <!-- Center core -->
+  <rect x="660" y="350" width="380" height="160" class="box-accent"/>
+  <text x="850" y="390" class="label">ALIProWeb Core</text>
+  <text x="850" y="425" class="body">Portal / Web UI, API layer, workflow logic,</text>
+  <text x="850" y="450" class="body">validation, transformation, routing, delivery</text>
+  <text x="850" y="475" class="body">and operational coordination</text>
+
+  <!-- Top integrations -->
+  <rect x="760" y="150" width="180" height="80" class="box"/>
+  <text x="850" y="188" class="small">Cognito</text>
+  <text x="850" y="212" class="body">Identity + auth</text>
+
+  <!-- Left column -->
+  <rect x="220" y="220" width="200" height="80" class="box"/>
+  <text x="320" y="258" class="small">API Gateway</text>
+  <text x="320" y="282" class="body">Managed ingress</text>
+
+  <rect x="180" y="350" width="220" height="80" class="box"/>
+  <text x="290" y="388" class="small">S3</text>
+  <text x="290" y="412" class="body">Durable artifacts</text>
+
+  <rect x="180" y="480" width="220" height="80" class="box"/>
+  <text x="290" y="518" class="small">DynamoDB</text>
+  <text x="290" y="542" class="body">Metadata + workflow state</text>
+
+  <rect x="220" y="610" width="200" height="80" class="box"/>
+  <text x="320" y="648" class="small">Lambda</text>
+  <text x="320" y="672" class="body">Event-driven execution</text>
+
+  <!-- Right column -->
+  <rect x="1280" y="220" width="200" height="80" class="box"/>
+  <text x="1380" y="258" class="small">CloudFront</text>
+  <text x="1380" y="282" class="body">Edge delivery</text>
+
+  <rect x="1300" y="350" width="220" height="80" class="box"/>
+  <text x="1410" y="388" class="small">HubSpot</text>
+  <text x="1410" y="412" class="body">Workflow visibility</text>
+
+  <rect x="1300" y="480" width="220" height="80" class="box"/>
+  <text x="1410" y="518" class="small">QuickBooks</text>
+  <text x="1410" y="542" class="body">Account alignment</text>
+
+  <rect x="1280" y="610" width="220" height="80" class="box-accent"/>
+  <text x="1390" y="648" class="small">ALI DBMS</text>
+  <text x="1390" y="672" class="body">System of record</text>
+
+  <!-- Lower support -->
+  <rect x="690" y="620" width="320" height="90" class="box-control"/>
+  <text x="850" y="658" class="small">Parameter Store</text>
+  <text x="850" y="682" class="body">Configuration + secrets</text>
+
+  <!-- Connectors to core -->
+  <line x1="850" y1="230" x2="850" y2="350" class="soft"/>
+
+  <line x1="420" y1="260" x2="660" y2="390" class="connector"/>
+  <line x1="400" y1="390" x2="660" y2="430" class="connector"/>
+  <line x1="400" y1="520" x2="660" y2="455" class="connector"/>
+  <line x1="420" y1="650" x2="660" y2="475" class="connector"/>
+
+  <line x1="1280" y1="260" x2="1040" y2="390" class="connector"/>
+  <line x1="1300" y1="390" x2="1040" y2="430" class="connector"/>
+  <line x1="1300" y1="520" x2="1040" y2="455" class="connector"/>
+  <line x1="1280" y1="650" x2="1040" y2="475" class="connector"/>
+
+  <line x1="850" y1="510" x2="850" y2="620" class="soft"/>
+
+  <!-- Platform / governance band -->
+  <rect x="100" y="820" width="1500" height="180" class="box"/>
+  <text x="130" y="856" class="group-title">Platform Control and Governance</text>
+
+  <rect x="140" y="890" width="220" height="72" class="box-control"/>
+  <text x="250" y="926" class="small">CloudFormation</text>
+  <text x="250" y="948" class="body">Infrastructure as code</text>
+
+  <rect x="390" y="890" width="220" height="72" class="box-control"/>
+  <text x="500" y="926" class="small">CodeCommit</text>
+  <text x="500" y="948" class="body">Proprietary source</text>
+
+  <rect x="640" y="890" width="920" height="72" class="box-control"/>
+  <text x="1100" y="926" class="small">IAM / Authorization Layer</text>
+  <text x="1100" y="948" class="body">Cross-cutting permissions for services, operators, deployment authority, and secrets access</text>
+
+  <!-- Public safety context -->
+  <rect x="100" y="1020" width="1500" height="48" class="box-accent"/>
+  <text x="130" y="1045" class="small" style="text-anchor:start;">911 / Public Safety Context</text>
+  <text x="380" y="1045" class="body-left">PS/ALI data supports emergency-services workflows where interoperability, correctness, and reliable downstream delivery matter.</text>
+</svg>

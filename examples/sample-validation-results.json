@@ -1,0 +1,10 @@
+{
+  "recordCount": 127,
+  "errors": [],
+  "warnings": [
+    {
+      "code": "ADDR_NORMALIZED",
+      "message": "Address casing normalized for 3 records"
+    }
+  ]
+}

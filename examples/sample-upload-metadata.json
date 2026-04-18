@@ -1,0 +1,8 @@
+{
+  "uploadId": "upl_demo_001",
+  "customerId": "cust_demo_123",
+  "submittedBy": "user@example.com",
+  "inputType": "xlsx",
+  "workflowType": "update",
+  "receivedAt": "2026-04-16T12:00:00Z"
+}

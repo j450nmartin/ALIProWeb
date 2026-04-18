@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="1040" viewBox="0 0 1760 1040">
+  <style>
+    .bg { fill: #f8fafc; }
+    .title { font: 700 30px Arial, sans-serif; fill: #111827; }
+    .subtitle { font: 400 15px Arial, sans-serif; fill: #475569; }
+
+    .label { font: 700 20px Arial, sans-serif; fill: #111827; text-anchor: middle; dominant-baseline: middle; }
+    .body { font: 400 14px Arial, sans-serif; fill: #475569; text-anchor: middle; dominant-baseline: middle; }
+    .body-left { font: 400 14px Arial, sans-serif; fill: #475569; text-anchor: start; dominant-baseline: middle; }
+    .small { font: 600 13px Arial, sans-serif; fill: #334155; text-anchor: middle; dominant-baseline: middle; }
+    .group-title { font: 700 16px Arial, sans-serif; fill: #334155; text-anchor: start; dominant-baseline: middle; }
+
+    .box { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; rx: 16; ry: 16; }
+    .box-accent { fill: #f8fafc; stroke: #94a3b8; stroke-width: 2; rx: 16; ry: 16; }
+    .box-control { fill: #f1f5f9; stroke: #94a3b8; stroke-width: 2; rx: 16; ry: 16; }
+
+    .arrow { stroke: #64748b; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+  </style>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1760" height="1040"/>
+
+  <!-- Title -->
+  <text x="64" y="56" class="title">ALIProWeb Architecture Overview</text>
+  <text x="64" y="88" class="subtitle">High-level production architecture for PS/ALI workflow processing and delivery</text>
+
+  <!-- Top flow -->
+  <rect x="48" y="232" width="200" height="88" class="box"/>
+  <text x="148" y="266" class="label">Customers</text>
+  <text x="148" y="292" class="body">Submit PS/ALI updates</text>
+
+  <rect x="288" y="220" width="240" height="112" class="box-accent"/>
+  <text x="408" y="258" class="label">Portal / Web UI</text>
+  <text x="408" y="286" class="body">User interaction</text>
+  <text x="408" y="308" class="body">Submission + status</text>
+
+  <rect x="568" y="220" width="200" height="112" class="box-accent"/>
+  <text x="668" y="258" class="label">API Gateway</text>
+  <text x="668" y="286" class="body">API routing</text>
+  <text x="668" y="308" class="body">Auth + throttling</text>
+
+  <rect x="808" y="220" width="240" height="112" class="box-accent"/>
+  <text x="928" y="258" class="label">Object Storage</text>
+  <text x="928" y="286" class="body">Durable ingestion boundary</text>
+  <text x="928" y="308" class="body">Replayable artifacts</text>
+
+  <rect x="1088" y="220" width="270" height="112" class="box-accent"/>
+  <text x="1223" y="258" class="label">Processing Layer</text>
+  <text x="1223" y="286" class="body">Validation, transformation</text>
+  <text x="1223" y="308" class="body">Routing + coordination</text>
+
+  <rect x="1398" y="232" width="180" height="88" class="box-accent"/>
+  <text x="1488" y="266" class="label">ALI DBMS</text>
+  <text x="1488" y="292" class="body">Authoritative system</text>
+
+  <!-- Top arrows -->
+  <line x1="248" y1="276" x2="288" y2="276" class="arrow"/>
+  <line x1="528" y1="276" x2="568" y2="276" class="arrow"/>
+  <line x1="768" y1="276" x2="808" y2="276" class="arrow"/>
+  <line x1="1048" y1="276" x2="1088" y2="276" class="arrow"/>
+  <line x1="1358" y1="276" x2="1398" y2="276" class="arrow"/>
+
+  <!-- Execution Environments -->
+  <rect x="96" y="432" width="424" height="192" class="box"/>
+  <text x="128" y="468" class="group-title">Execution Environments</text>
+
+  <rect x="128" y="488" width="112" height="72" class="box"/>
+  <text x="184" y="525" class="small">Serverless</text>
+
+  <rect x="256" y="488" width="136" height="72" class="box"/>
+  <text x="324" y="525" class="small">EC2 + Containers</text>
+
+  <rect x="408" y="488" width="80" height="72" class="box-control"/>
+  <text x="448" y="525" class="small">SSM</text>
+
+  <text x="308" y="592" class="body">Event-driven + batch + controlled operations</text>
+
+  <!-- Supporting Services / Integrations -->
+  <rect x="560" y="432" width="472" height="288" class="box"/>
+  <text x="592" y="468" class="group-title">Supporting Services / Integrations</text>
+
+  <!-- 3-column grid -->
+  <!-- Row 1 -->
+  <rect x="592" y="488" width="128" height="64" class="box"/>
+  <text x="656" y="520" class="small">Cognito</text>
+
+  <rect x="736" y="488" width="128" height="64" class="box"/>
+  <text x="800" y="520" class="small">DynamoDB</text>
+
+  <rect x="880" y="488" width="128" height="64" class="box"/>
+  <text x="944" y="520" class="small">S3</text>
+
+  <!-- Row 2 -->
+  <rect x="592" y="568" width="128" height="64" class="box"/>
+  <text x="656" y="600" class="small">HubSpot</text>
+
+  <rect x="736" y="568" width="128" height="64" class="box"/>
+  <text x="800" y="600" class="small">QuickBooks</text>
+
+  <rect x="880" y="568" width="128" height="64" class="box"/>
+  <text x="944" y="600" class="small">CloudFront</text>
+
+  <!-- Row 3 -->
+  <rect x="592" y="648" width="128" height="64" class="box"/>
+  <text x="656" y="680" class="small">Lambda</text>
+
+  <rect x="736" y="648" width="128" height="64" class="box"/>
+  <text x="802" y="680" class="small">Parameter Store</text>
+
+  <!-- Platform Controls -->
+  <rect x="1072" y="432" width="376" height="192" class="box-control"/>
+  <text x="1104" y="468" class="group-title">Platform Controls</text>
+
+  <rect x="1104" y="488" width="152" height="72" class="box-control"/>
+  <text x="1180" y="525" class="small">CloudFormation</text>
+
+  <rect x="1272" y="488" width="144" height="72" class="box-control"/>
+  <text x="1344" y="525" class="small">CodeCommit</text>
+
+  <text x="1260" y="592" class="body">Infrastructure + workflow lifecycle management</text>
+
+  <!-- Public Safety Context -->
+  <rect x="96" y="752" width="1448" height="96" class="box-control"/>
+  <text x="136" y="786" class="group-title" >911 / Public Safety Context</text>
+  <text x="136" y="816" class="body-left">PS/ALI data enables accurate location information for emergency services.</text>
+
+  <!-- IAM -->
+  <rect x="176" y="872" width="1280" height="64" class="box-control"/>
+  <text x="816" y="904" class="label">IAM / Authorization Layer — cross-cutting access control</text>
+</svg>

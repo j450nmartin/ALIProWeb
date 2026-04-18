@@ -1,0 +1,11 @@
+/aliproweb/dev/hubspot/api-key
+/aliproweb/dev/quickbooks/client-id
+/aliproweb/dev/quickbooks/client-secret
+/aliproweb/dev/dbms/endpoint
+/aliproweb/dev/notifications/slack-webhook
+
+/aliproweb/prod/hubspot/api-key
+/aliproweb/prod/quickbooks/client-id
+/aliproweb/prod/quickbooks/client-secret
+/aliproweb/prod/dbms/endpoint
+/aliproweb/prod/notifications/slack-webhook
